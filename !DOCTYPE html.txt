@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>내 첫 사이트</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #667eea, #764ba2);
+      color: white;
+      text-align: center;
+    }
+    header {
+      padding: 50px;
+      font-size: 2em;
+      font-weight: bold;
+    }
+    .card {
+      background: white;
+      color: black;
+      margin: 20px auto;
+      padding: 20px;
+      border-radius: 15px;
+      width: 80%;
+      max-width: 400px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    }
+    button {
+      background: #667eea;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #5a67d8;
+    }
+  </style>
+</head>
+<body>
+
+<header>✨ 내 첫 웹사이트 ✨</header>
+
+<div class="card">
+  <h2>👋 안녕!</h2>
+  <p>나는 ○○야!</p>
+</div>
+
+<div class="card">
+  <h2>🎯 취미</h2>
+  <p>게임, 음악 듣기, 유튜브 보기</p>
+</div>
+
+<div class="card">
+  <h2>📞 연락</h2>
+  <button onclick="alert('인스타: @your_id')">연락하기</button>
+</div>
+
+</body>
+</html>
